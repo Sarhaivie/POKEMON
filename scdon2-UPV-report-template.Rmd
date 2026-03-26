@@ -41,8 +41,8 @@ Acknowledgements:
 - Nous remercions aussi ...
 biblio-style: elsarticle-harv
 session: 2026
-team: XXX
-groupeTD : TD1 ou TD2
+team: PokéGirl
+groupeTD : TD1
 Abstract: L'image ci-dessous vous donne quelques conseils pour rédiger un bon résumé.\newline
   ![](good-abstract.png){width=10cm height=10cm}
 always_allow_html: true
@@ -86,7 +86,7 @@ Vous devez décrire les principaux rôles de chaque membre du groupe dans l'équ
 
 Sarah Guilleminot : Étudiant n°XXXX, Resp. de la collecte des données.
 
-Sara Fenina : Étudiant n°XXXX, Resp. du rapport.
+Sara Fenina : Étudiant n°22411291, Resp. de la gestion de données.
 
 ....
 
